@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/tmp/research_data"],
+      "transport": "stdio"
+    },
+    "fetch": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-fetch"],
+      "transport": "stdio"
+    }
+  },
+  "settings": {
+    "tool_timeout_seconds": 30,
+    "max_content_length": 8000
+  }
+}
